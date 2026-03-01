@@ -1,24 +1,24 @@
-# Pokédex
+# Pokédex 🔴
 
-Este é o meu primeiro projeto no curso de **Análise e Desenvolvimento de Sistemas (ADS)**.  
-A ideia é criar uma Pokédex simples, consumindo dados de uma API pública de Pokémon para listar e exibir informações básicas dos monstrinhos.
+Meu primeiro projeto no curso de **Análise e Desenvolvimento de Sistemas (ADS)**.  
+Uma Pokédex simples que consome dados da [PokéAPI](https://pokeapi.co/) para listar e exibir informações básicas dos Pokémon.
 
 ## 🚀 Tecnologias Utilizadas
 
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
-- [PokéAPI](https://pokeapi.co/) (API pública de Pokémon)
+- [PokéAPI](https://pokeapi.co/)
 
 ## 📁 Estrutura do Projeto
-
+```
 Pokedex/
 │
-├── style.css # Estilos da aplicação
-├── script.js # 
-├── index.html # Página principal
-└── README.md # Documentação do projeto
-
+├── index.html    # Página principal
+├── style.css     # Estilos da aplicação
+├── script.js     # Lógica e consumo da API
+└── README.md     # Documentação do projeto
+```
 
 ## 📌 Funcionalidades
 
@@ -28,19 +28,19 @@ Pokedex/
 
 ## 🧠 Aprendizados
 
-Este projeto está sendo desenvolvido para praticar:
+Projeto desenvolvido para praticar:
 
 - Manipulação do DOM com JavaScript
 - Requisições assíncronas com `fetch`
-- Organização de código e boas práticas
 - Consumo de APIs públicas
+- Organização de código e boas práticas
 
 ## 📸 Captura de Tela
 
-<img width="430" height="591" alt="image" src="https://github.com/user-attachments/assets/e464a74f-c9b6-4482-af0d-8478aaef84cf" />
+<img width="430" height="591" alt="Pokédex preview" src="https://github.com/user-attachments/assets/e464a74f-c9b6-4482-af0d-8478aaef84cf" />
 
-👩‍💻 Autora
+## 👩‍💻 Autora
 
-Carla Victória
-Estudante de Análise e Desenvolvimento de Sistemas
-GitHub
+**Carla Victória**  
+Estudante de Análise e Desenvolvimento de Sistemas  
+[![GitHub](https://img.shields.io/badge/GitHub-CarlaNome-181717?style=flat&logo=github)](https://github.com/CarlaNome)
